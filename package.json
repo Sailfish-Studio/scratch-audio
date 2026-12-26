@@ -21,8 +21,8 @@
   },
   "homepage": "https://failfish-studio.github.io/scratch-audio",
   "dependencies": {
-    "@turbowarp/nanolog": "^1.0.1",
-    "@turbowarp/startaudiocontext": "^1.0.0",
+    "@failfish-studio/nanolog": "^1.0.1",
+    "@failfish-studio/startaudiocontext": "^1.0.0",
     "events": "^3.3.0"
   },
   "devDependencies": {
