@@ -1,5 +1,5 @@
 {
-  "name": "scratch-audio",
+  "name": "@failfish-studio/scratch-audio",
   "version": "0.1.0",
   "description": "audio engine for scratch 3.0",
   "main": "./src/index.js",
@@ -13,13 +13,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TurboWarp/scratch-audio.git"
+    "url": "https://github.com/failfish-Studio/scratch-audio.git"
   },
   "license": "BSD-3-Clause",
   "bugs": {
-    "url": "https://github.com/TurboWarp/scratch-audio/issues"
+    "url": "https://github.com/failfish-Studio/scratch-audio/issues"
   },
-  "homepage": "https://github.com/TurboWarp/scratch-audio#readme",
+  "homepage": "https://failfish-studio.github.io/scratch-audio",
   "dependencies": {
     "@turbowarp/nanolog": "^1.0.1",
     "@turbowarp/startaudiocontext": "^1.0.0",
